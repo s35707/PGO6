@@ -2,13 +2,12 @@ public class Employee{
     String employeeId;
     String firstName;
     String lastName;
-    double baseSalary;
+    double baseSalary = 1000;
 
-    public Employee(String id, String firstn, String lastn, double salary){
+    public Employee(String id, String firstn, String lastn){
         employeeId = id;
         firstName = firstn;
         lastName = lastn;
-        baseSalary = salary;
 
     }
 
@@ -16,16 +15,16 @@ public class Employee{
     public final String getEmployeeId(Employee employee){
         return employee.employeeId;
     }
-    public static double calculateMonthlyCost(Employee employee){
-        return employee.baseSalary;
+    public double calculateMonthlyCost(){
+        return this.baseSalary;
     }
-    public static String introduceYourself(Employee employee){
-        return employee.firstName +" "+ employee.lastName;
+    public String introduceYourself(){
+        return this.firstName+" "+this.lastName+" Id: "+this.employeeId;
     }
 
     @Override
     public String toString() {
-        return introduceYourself(this);
+        return this.firstName + " " + this.lastName;
     }
 
     @Override
