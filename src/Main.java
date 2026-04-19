@@ -2,10 +2,9 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        Employee employee1 = new Employee("1","Jake","Park");
-        Employee employee2 = new Employee("2","Meg","Thomas");
-        Developer developer1 = new Developer("3", "Feng", "Min", "java", 7);
-        System.out.println(developer1.introduceYourself());
-        System.out.println(developer1.getMainLanguage());
+        Tester tester1 = new Tester("1","Jake","Park",81,true);
+        Tester tester2 = new Tester("2","Meg","Thomas",7,false);
+        System.out.println(tester1.runTestingReport());
+        System.out.println(tester2.introduceYourself());
     }
 }
